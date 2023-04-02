@@ -87,7 +87,7 @@ Tidak, sebagian besar cara yang dijelaskan di atas tidak memerlukan pengetahuan 
 
 **Apa saja platform blogging gratis yang dapat saya gunakan?**
 
-Beberapa platform blogging gratis yang dapat digunakan antara lain Blogger, Medium, dan Tumblr.
+Beberapa platform blogging gratis yang dapat digunakan antara lain Blogger, [medium](https://medium.com/), dan Tumblr.
 
 **Apa saja layanan web hosting yang menyediakan website builder gratis?**
 
